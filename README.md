@@ -69,11 +69,28 @@ This project demonstrates the following engine programming concepts highly relev
 ### 3. Project Folder Structure
 
 Organize your project directory as follows before building:
+```
+Your Project Root/
+├── src/           (All .h and .cpp files go here)
+├── scripts/       (game_config.lua, enemy_logic.lua)
+├── lib/
+│   ├── sol/       (Extract sol2 here)
+│   └── lua/       (Copy lua include folder and lua54.lib here)
+├── assets/        (Place a font file, e.g., arial.ttf, here)
+└── (Visual Studio .sln and .vcxproj files)
+```
+
+### 4. Build and Run
+
+1.  Ensure all dependencies are correctly linked.
+2.  Build the project in **Release x64** mode.
+3.  Run the executable. Use **W, A, S, D** to move the blue player cube and **SPACE** to jump.
+4.  **Modify `scripts/game_config.lua` or `scripts/enemy_logic.lua` while the application is running and see the changes take effect immediately upon script reload (triggered by closing and restarting the app for this demo).** Try changing `jumpForce`, `spawnInterval`, or the `message`.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is for portfolio purposes and licensed under the MIT License - see the [LICENSE](LICENSE) file for details. Also, libraries used (SFML, Lua, sol2) have their own licenses. Please respect them.
 
 Copyright (c) 2024 Mohamed Sobhy Elkharashy
